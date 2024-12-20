@@ -1,6 +1,4 @@
-Welcome to the OOPWorkshop wiki!
-
-- Project: Currency converter
+# Currency converter
 
 ## Udvidet Kravspecifikation
 
